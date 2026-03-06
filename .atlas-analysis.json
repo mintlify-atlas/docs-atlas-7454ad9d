@@ -1,0 +1,124 @@
+{
+  "projectType": "frontend",
+  "projectName": "Luan Nguyen Portfolio",
+  "projectDescription": "A modern, Spotify-inspired personal portfolio website built with Next.js, TypeScript, and TailwindCSS",
+  "theme": "almond",
+  "primaryColor": "#040404",
+  "lightColor": null,
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": ["introduction", "quickstart"]
+          },
+          {
+            "group": "Setup & Configuration",
+            "pages": [
+              "setup/installation",
+              "setup/environment-variables",
+              "setup/docker"
+            ]
+          },
+          {
+            "group": "Customization",
+            "pages": [
+              "customization/overview",
+              "customization/personal-info",
+              "customization/projects",
+              "customization/experience",
+              "customization/styling"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/blog-system",
+              "features/github-contributions",
+              "features/spotify-integration",
+              "features/analytics"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/overview",
+              "deployment/vercel",
+              "deployment/aws",
+              "deployment/docker"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Components",
+        "groups": [
+          {
+            "group": "Core Components",
+            "pages": [
+              "components/profile-card",
+              "components/navigation",
+              "components/footer"
+            ]
+          },
+          {
+            "group": "Section Components",
+            "pages": [
+              "components/sections/projects",
+              "components/sections/experience",
+              "components/sections/skills",
+              "components/sections/programming-languages",
+              "components/sections/github-contributions",
+              "components/sections/spotify-album"
+            ]
+          },
+          {
+            "group": "UI Components",
+            "pages": [
+              "components/ui/loader",
+              "components/ui/spotlight",
+              "components/ui/background-gradient",
+              "components/ui/moving-border",
+              "components/ui/typewriter-effect"
+            ]
+          },
+          {
+            "group": "Blog Components",
+            "pages": [
+              "components/blog/blog-header",
+              "components/blog/blog-post-card",
+              "components/blog/blog-post-content"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Spotify-inspired dark theme design",
+    "Markdown-based blog system with gray-matter",
+    "GitHub contributions calendar integration",
+    "Spotify album integration",
+    "Framer Motion animations",
+    "Responsive mobile navigation",
+    "Lazy-loaded components for performance",
+    "Vercel Analytics and Speed Insights",
+    "Docker support with hot reload",
+    "TypeScript for type safety"
+  ],
+  "publicApiSurface": [
+    "ProfileCard component",
+    "Projects section with personalProjects data",
+    "ExperienceItem with experienceLists data",
+    "Skills and ProgrammingLanguages sections",
+    "GithubContributions calendar",
+    "SpotifyAlbum integration",
+    "Blog system with Markdown posts",
+    "Navigation and MobileNav components",
+    "UI components: Loader, Spotlight, BackgroundGradient, MovingBorder, TypewriterEffect",
+    "useOutsideClick custom hook"
+  ]
+}
